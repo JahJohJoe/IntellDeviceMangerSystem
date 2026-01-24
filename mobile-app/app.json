@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "IntellDeviceManager",
+    "slug": "intell-device-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.intelldevicemanager"
+    },
+    "android": {},
+    "web": {},
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow IntellDeviceManager to access your camera to scan device QR codes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you upload maintenance images."
+        }
+      ],
+      "expo-font",
+      "expo-localization"
+    ],
+    "scheme": "intell-device-manager"
+  }
+}
